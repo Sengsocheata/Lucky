@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS transition-timing-function Property</title>
+    <style>
+        div {
+            position: relative;
+            margin: 20px;
+            width: 120px;
+            text-align: center;
+            border-radius: 5%;
+            background: rgb(255, 0, 149);
+            transition-property: width;
+            transition-duration: 1s;
+            border-color: 2px solid red;
+        }
+        .ease {
+            transition-timing-function: ease;
+        }
+        .linear {
+            transition-timing-function: linear;
+        }
+        .easein {
+            transition-timing-function: ease-in;
+        }
+        .easeout {
+            transition-timing-function: ease-out;
+        }
+        .easeinout {
+            transition-timing-function: ease-in-out;
+        }
+        div:hover {
+            width: 80%;
+        }
+    </style>
+</head>
+<body>
+    <h2>CSS transition-timing-function Property</h2>
+    <section style="border: 2px solid rgb(76, 0, 255)">
+        <div class="ease">EASE</div>
+        <div class="linear">LINEAR</div>
+        <div class="easein">EASE-IN</div>
+        <div class="easeout">EASE-OUT</div>
+        <div class="easeinout">EASE-IN-OUT</div>
+    </section>
+</body>
+</html>

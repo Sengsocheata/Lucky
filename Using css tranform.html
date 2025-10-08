@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main-div {
+            width: 200px;
+            height: 200px;
+            padding: 30px;
+            border-radius: 50%;
+            margin-left: 100px;
+            border: 2px dotted rgb(0, 0, 0);
+            text-align: center;
+        }
+        .main-div .multiple-transform {
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        background: rgb(235, 62, 91);
+        transform: transfrom 3s linear;
+    }
+    .main-div .multiple-transform: hover{
+        transform: ratate(360deg) scale(1.5) skewY(-20deg);
+    } 
+    </style>
+</head>
+<body>
+    <h3> Example for CSS Multiple transform</h3>
+    <div class="main-div">
+        <div class="multiple-transform"></div>
+    </div>
+
+</body>
+</html>

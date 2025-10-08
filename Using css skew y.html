@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkewY</title>
+    <style>
+        .normaolval{
+            width:200px;    
+            padding:20px;
+            background-color: gold;
+            text-align: center;
+        }
+        .normaolval1 {
+            width: 200px;
+            padding: 20px;
+            background-color: aqua;
+            text-align: center;
+            width: 200px;
+            padding: 20px;
+            background-color: blueviolet;
+            transform: skewY(-10deg);
+            text-align: center;
+            -ms-transform: skewY(-10deg);
+            /*IE*/
+            -webkit-transform: skewY(-10deg);
+            /*Safari and Chorme*/
+            
+        }
+        
+        .skewy2 {
+            width: 200px;
+            padding: 20px;
+            background-color: rgb(238, 146, 7);
+            transform: skewY(10deg);
+            -ms-transform: skewY(10deg);
+            /*IE*/
+            -webkit-transform: skewY(10deg);
+        }
+    </style>
+</head>
+<body>
+    
+    <p>Skew(y) property defines y values of the object</p>
+    <div class="normaolval">This is without skewY method</div>
+    <div class="normaolval1">skewY:-10deg;</div>
+<div class="skewy2">skewY:10deg;</div>
+    
+</body>
+</html>
